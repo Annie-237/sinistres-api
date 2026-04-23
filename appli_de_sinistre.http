@@ -1,0 +1,6 @@
+@appli_de_sinistre_HostAddress = http://localhost:5090
+
+GET {{appli_de_sinistre_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
